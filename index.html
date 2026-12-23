@@ -27,17 +27,27 @@ h1{margin:0;font-size:34px;line-height:1.15;font-weight:800;text-wrap:balance;mi
 h2{margin:36px 0 4px;font-size:24px;line-height:1.25;font-weight:800}
 .note{margin:0 0 8px;color:var(--soft)}
 ul{list-style:none;margin:0;padding:0}
+.best{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px;margin-top:16px}
+.best li:first-child{grid-column:1/-1}
+.best a{display:block;position:relative;text-decoration:none}
+.best img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:10px;margin-bottom:12px}
+.best li:first-child img{aspect-ratio:4/3}
+.best em{position:absolute;top:0;left:0;padding:6px 12px;background:var(--yellow);font-style:normal;font-weight:800;border-radius:10px 0 10px 0}
+.best li:first-child em{padding:8px 18px;font-size:22px}
+.best b{display:block;font-size:19px;font-weight:700}
+.best li:first-child b{font-size:24px;font-weight:800}
+.best span{display:block;color:var(--soft)}
 .shop li{border-bottom:1px solid var(--line)}
 .shop a{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:center;padding:16px 0;text-decoration:none}
 .shop img{display:block;width:120px;height:120px;border:1px solid var(--line);border-radius:8px}
 .shop b{display:block;font-size:19px;font-weight:700}
 .shop span{display:block;color:var(--soft)}
-.shop .go{margin-top:8px;color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:4px;text-underline-offset:4px}
+.shop .go,.best .go{margin-top:8px;color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:4px;text-underline-offset:4px}
 .vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px;margin-top:16px}
 .vids a{display:block;text-decoration:none;font-weight:600;line-height:1.4}
 .vids img{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:8px;margin-bottom:8px}
-.sub:active,.shop a:active,.vids a:active{opacity:.7}
-@media (hover:hover){.shop a:hover b,.vids a:hover{text-decoration:underline}}
+.sub:active,.shop a:active,.best a:active,.vids a:active{opacity:.7}
+@media (hover:hover){.shop a:hover b,.best a:hover b,.vids a:hover{text-decoration:underline}}
 footer{padding:36px 0 40px;color:var(--soft);font-size:15px}
 </style>
 </head>
@@ -48,6 +58,12 @@ footer{padding:36px 0 40px;color:var(--soft);font-size:15px}
   <a class="sub" href="https://www.youtube.com/channel/UCc0bJka9O4vkXyxXPNLg3CA?sub_confirmation=1">유튜브 구독하기</a>
 </div></header>
 <main class="in">
+  <h2>이거왜그래가 고른 베스트 3</h2>
+  <ul class="best">
+    <li><a href="https://link.coupang.com/a/jIs64tZsk0" rel="sponsored noopener"><img src="img/ant.jpg" alt="" width="800" height="800"><div><em>1위</em><b>LED 개미집</b><span>개미를 넣으면 투명한 벽 너머로 개미들의 하루가 다 보여요. 파란 불빛이 켜지는 작은 왕국</span><span class="go">개미집 구경하기</span></div></a></li>
+    <li><a href="https://link.coupang.com/a/jItjowWeu4" rel="sponsored noopener"><img src="img/crystal.jpg" alt="" width="400" height="400"><div><em>2위</em><b>크리스탈 결정 키우기</b><span>가루가 보석 같은 결정으로 자라나요. 내 책상에서 직접 키우는 보랏빛 크리스탈</span><span class="go">다 자란 모습 보기</span></div></a></li>
+    <li><a href="https://link.coupang.com/a/jIs4TiyXvg" rel="sponsored noopener"><img src="img/cosmos.jpg" alt="" width="400" height="400"><div><em>3위</em><b>코스모스 (칼 세이건)</b><span>밤하늘을 보다가 "우리는 어디서 왔을까?" 궁금했다면. 오랫동안 사랑받은 우주 이야기</span><span class="go">우주 이야기 펼쳐 보기</span></div></a></li>
+  </ul>
   <h2>영상과 함께 볼 만한 것</h2>
   <p class="note">수수료는 다음 "왜?"를 찾아 영상으로 만드는 데 큰 힘이 됩니다. 영상이 재밌었다면 좋아할 만한 것만 골랐어요.</p>
   <ul class="shop">
@@ -57,12 +73,9 @@ footer{padding:36px 0 40px;color:var(--soft);font-size:15px}
     <li><a href="https://link.coupang.com/a/jIthMwnjwq" rel="sponsored noopener"><img src="img/plasma.jpg" alt="" width="400" height="400" loading="lazy"><div><b>플라즈마볼</b><span>손을 대면 유리공 속 번개가 손끝으로 모여들어요. 불을 끄면 더 멋진 책상 위 번개</span><span class="go">번개 만져 보러 가기</span></div></a></li>
     <li><a href="https://link.coupang.com/a/jIs9Z8d9oG" rel="sponsored noopener"><img src="img/ferro.jpg" alt="" width="400" height="400" loading="lazy"><div><b>액체자석 관찰 세트</b><span>자석을 가까이 대면 검은 액체가 뾰족뾰족 솟아나 따라와요. 살아 있는 것 같은 액체</span><span class="go">움직이는 액체 보기</span></div></a></li>
     <li><a href="https://link.coupang.com/a/jIs42eDXpc" rel="sponsored noopener"><img src="img/microscope.jpg" alt="" width="400" height="400" loading="lazy"><div><b>카슨 LED 포켓 현미경</b><span>소금 한 알, 나뭇잎, 옷감이 60~120배로 커져요. 주머니에 넣고 어디서나 들여다보는 작은 세상</span><span class="go">얼마나 크게 보이나 보기</span></div></a></li>
-    <li><a href="https://link.coupang.com/a/jItjowWeu4" rel="sponsored noopener"><img src="img/crystal.jpg" alt="" width="400" height="400" loading="lazy"><div><b>크리스탈 결정 키우기</b><span>가루가 보석 같은 결정으로 자라나요. 내 책상에서 직접 키우는 보랏빛 크리스탈</span><span class="go">다 자란 모습 보기</span></div></a></li>
     <li><a href="https://link.coupang.com/a/jIs7AjEsxg" rel="sponsored noopener"><img src="img/jelly.jpg" alt="" width="400" height="400" loading="lazy"><div><b>해파리 멍등</b><span>빛나는 물속을 해파리가 둥실둥실. 깊은 바다를 방 안으로 옮겨 온 듯한 무드등</span><span class="go">바닷속 불빛 보기</span></div></a></li>
     <li><a href="https://link.coupang.com/a/jIthn0Uye4" rel="sponsored noopener"><img src="img/telescope.jpg" alt="" width="400" height="400" loading="lazy"><div><b>디스커버리 망원경 + 삼각대</b><span>맨눈으로는 안 보이던 달의 구덩이를 내 눈으로 직접. 최대 100배, 삼각대까지 한 세트</span><span class="go">달 보러 가기</span></div></a></li>
     <li><a href="https://link.coupang.com/a/jItiZwFP08" rel="sponsored noopener"><img src="img/globe.jpg" alt="" width="400" height="400" loading="lazy"><div><b>서전지구 LED 별자리 지구본</b><span>낮에는 세계지도, 불을 켜면 별자리가 떠올라요. 세계전도와 국기 스티커도 함께</span><span class="go">불 켠 모습 보기</span></div></a></li>
-    <li><a href="https://link.coupang.com/a/jIs64tZsk0" rel="sponsored noopener"><img src="img/ant.jpg" alt="" width="400" height="400" loading="lazy"><div><b>LED 개미집</b><span>개미를 넣으면 투명한 벽 너머로 개미들의 하루가 다 보여요. 파란 불빛이 켜지는 작은 왕국</span><span class="go">개미집 구경하기</span></div></a></li>
-    <li><a href="https://link.coupang.com/a/jIs4TiyXvg" rel="sponsored noopener"><img src="img/cosmos.jpg" alt="" width="400" height="400" loading="lazy"><div><b>코스모스 (칼 세이건)</b><span>밤하늘을 보다가 "우리는 어디서 왔을까?" 궁금했다면. 오랫동안 사랑받은 우주 이야기</span><span class="go">우주 이야기 펼쳐 보기</span></div></a></li>
   </ul>
   <h2>긴 영상으로 더 보기</h2>
   <ul class="vids">
