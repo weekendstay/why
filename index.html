@@ -28,7 +28,8 @@ h2{margin:36px 0 4px;font-size:24px;line-height:1.25;font-weight:800}
 .note{margin:0 0 8px;color:var(--soft)}
 ul{list-style:none;margin:0;padding:0}
 .shop li{border-bottom:1px solid var(--line)}
-.shop a{display:block;padding:16px 0;text-decoration:none}
+.shop a{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:center;padding:16px 0;text-decoration:none}
+.shop img{display:block;width:120px;height:120px;border:1px solid var(--line);border-radius:8px}
 .shop b{display:block;font-size:19px;font-weight:700}
 .shop span{display:block;color:var(--soft)}
 .shop .go{margin-top:8px;color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:4px;text-underline-offset:4px}
@@ -50,8 +51,8 @@ footer{padding:36px 0 40px;color:var(--soft);font-size:15px}
   <h2>영상과 함께 볼 만한 것</h2>
   <p class="note">수수료는 다음 "왜?"를 찾아 영상으로 만드는 데 큰 힘이 됩니다. 직접 써 본 후기가 아니라 영상과 어울리는 상품을 골랐어요.</p>
   <ul class="shop">
-    <li><a href="https://link.coupang.com/a/jH4UAToHKK" rel="sponsored noopener"><b>위험한 과학책 10주년 기념판</b><span>"지구가 자전을 멈추면?" 같은 엉뚱한 질문에 과학으로 답하는 책</span><span class="go">쿠팡에서 보기</span></a></li>
-    <li><a href="https://link.coupang.com/a/jH4XfXH2wS" rel="sponsored noopener"><b>보석 캐기 탐험 세트</b><span>블록을 파서 보석을 찾는 놀이 키트. 가루가 날릴 수 있어요</span><span class="go">쿠팡에서 보기</span></a></li>
+    <li><a href="https://link.coupang.com/a/jH4UAToHKK" rel="sponsored noopener"><img src="img/book.jpg" alt="" width="400" height="400"><div><b>위험한 과학책 10주년 기념판</b><span>"지구가 자전을 멈추면?" 같은 엉뚱한 질문에 과학으로 답하는 책</span><span class="go">쿠팡에서 보기</span></div></a></li>
+    <li><a href="https://link.coupang.com/a/jH4XfXH2wS" rel="sponsored noopener"><img src="img/gem.jpg" alt="" width="400" height="400"><div><b>보석 캐기 탐험 세트</b><span>블록을 파서 보석을 찾는 놀이 키트. 가루가 날릴 수 있어요</span><span class="go">쿠팡에서 보기</span></div></a></li>
   </ul>
   <h2>긴 영상으로 더 보기</h2>
   <ul class="vids">
